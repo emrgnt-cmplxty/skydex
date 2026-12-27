@@ -17,7 +17,7 @@ def poisson(k, m): return sum(math.exp(-m + i * math.log(m) - math.lgamma(i + 1)
 def count(k): return solve(lambda m: 1 - poisson(k - 1, m) < .025, 1e-9, 200), solve(lambda m: poisson(k, m) > .025, 1e-9, 200)
 for name, L in (("listed", listed), ("others", others), ("quiet blue", quiet)):
     print("%-10s %3d usable | fade %d | brightening %d | sudden fade %d | sudden brightening %d | swing below the middle %.3f" % (name, len(L), n(L, "dips"), n(L, "brightenings"), n(L, "sudden_fades"), n(L, "sudden_brightenings"), middle([float(r["lower_quarter"]) for r in L])))
-print("8 of 21 is %.0f in 100, 95%% range %.0f to %.0f" % ((100 * n(listed, "dips") / len(listed),) + tuple(100 * x for x in share(n(listed, "dips"), len(listed)))))
+print("8 of 22 is %.0f in 100, 95%% range %.0f to %.0f" % ((100 * n(listed, "dips") / len(listed),) + tuple(100 * x for x in share(n(listed, "dips"), len(listed)))))
 clean = lambda L: [r for r in L if r["light_of_neighbors_mixed_in"] != "yes"]
 print("without neighbors' light: %d of %d against %d of %d" % (n(clean(listed), "dips"), len(clean(listed)), n(clean(others), "dips"), len(clean(others))))
 g = random.Random(1); both = listed + others; hit = 0; N = 20000      # deals the word "listed" anew within each galaxy, in thirds of brightness
@@ -27,7 +27,7 @@ for gal in ("LMC", "SMC"):
     for i, r in enumerate(q): box.setdefault((gal, 3 * i // len(q)), []).append(r)
 B = [([int(r["dips"]) > 0 for r in q], sum(r["group"] == "listed" for r in q)) for q in box.values()]
 for _ in range(N): hit += sum(sum(g.sample(d, k)) for d, k in B) >= n(listed, "dips")
-print("8 or more by lot: %d of %d deals (the study's own deal, with classes of infrared brightness: 6 of 20,000)" % (hit, N))
+print("8 or more by lot: %d of %d deals (the study's own deal, with classes of infrared brightness: 8 of 20,000)" % (hit, N))
 for gal, hk, hy in (("LMC", 30, 2455.9), ("SMC", 7, 706.3), ("MW", 15, 3936.6)):
     L = [r for r in S if r["galaxy"] == gal and r["group"] in ("listed", "red supergiant, not listed") and r["light_of_neighbors_mixed_in"] != "yes"]
     y = sum(float(r["years_watched"]) for r in L); k = sum(int(r["sudden_fades"]) for r in L); a, b = count(k)

@@ -14,6 +14,7 @@ HV 2236,LMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printe
 [W60] C2,LMC,rsg-five-galaxy-episodic-dimmings,0.996,0.57,0,,0,0,yes,0.8,
 HV 5848,LMC,rsg-five-galaxy-episodic-dimmings,0.614,0.55,0,,0,0,,0.56,
 HV 2228,SMC,rsg-five-galaxy-episodic-dimmings,0.628,0.52,0,,0,0,,0.64,
+HV 2649,LMC,rsg-five-galaxy-episodic-dimmings,0.610 (in its results.json),0.48,0,,0,0,,0.66,first counted as not listed
 HV 1652,SMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,0.48,0,,0,0,,0.58,
 HV 5961,LMC,rsg-m33-lmc-great-dimmings-2026,0.998,0.46,0,,0,0,,0.78,
 SP77 45-62,LMC,massive-star-episodic-ejections-cross-hr,0.33 to 0.76 for five stars together,0.46,0,,0,0,,0.76,
