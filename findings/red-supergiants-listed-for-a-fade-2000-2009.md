@@ -119,7 +119,7 @@ Counted alike, there were 2.6 times as many after 2014 in the Large Cloud, which
 
 ## How we measured
 
-- **Stars:** 497 red supergiants that no entry lists (289 in the Large Cloud, 114 in the Small Cloud, 94 in the Milky Way), 26 listed ones and 60 quiet blue stars. In the Clouds they are brighter than -9.5 in the infrared (absolute Ks) and than V = 13.6. In the Milky Way they are brighter than -5 in all light together (bolometric), with V from 8.5 to 12.8. Three of the 26 are fainter than our limit of V = 13.6 and were counted apart. One of them, HV 916, faded four times. Of the other 23, HV 2236 couldn't be measured.
+- **Stars:** 497 red supergiants that no entry lists for a fade after 2014 (289 in the Large Cloud, 114 in the Small Cloud, 94 in the Milky Way), 26 listed ones and 60 quiet blue stars. In the Clouds they are brighter than -9.5 in the infrared (absolute Ks) and than V = 13.6. In the Milky Way they are brighter than -5 in all light together (bolometric), with V from 8.5 to 12.8. Three of the 26 are fainter than our limit of V = 13.6 and were counted apart. One of them, HV 916, faded four times. Of the other 23, HV 2236 couldn't be measured.
 - **Light:** all nights of grade A and B, one middle value for each night, then averages over 40 days with at least four nights.
 - **The rule:** the star's middle is 1. A fade is a loss of 47.5% or more in two neighboring averages. One empty average between them is allowed. We counted light and not magnitudes, because only then a steady swing is even on both sides.
 - **Usable** is a star if at least 30 of 100 fades planted into a flat star with the same nights come back.
