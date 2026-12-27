@@ -24,7 +24,7 @@ summary_rows:
 - label: Listed stars that had faded before
   value: "8 of 22"
   dim: "0.7 magnitudes or more in visible light, 2000 to 2009"
-- label: Similar stars that no entry names
+- label: Similar stars that no entry lists
   value: "16 of 358"
   dim: "same galaxies, same rule"
 - label: Listed stars that brightened as much
@@ -72,7 +72,7 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-Red supergiants are huge, cool stars near the end of their lives. When one suddenly fades, it may have thrown off gas that turned into dust, as Betelgeuse probably did in 2019. Entries in this hunt list such fades after 2014. We looked at the same stars in an older survey. **Of 22 that could be measured, 8 had already lost about half of their visible light or more between 2000 and 2009.** Of 358 similar stars that no entry names, only 16 had. Nine of the 21 also brightened by as much. So a deep fade alone doesn't show that such a star threw something off. The other 13 didn't lose that much, and their later fades may still be special.
+Red supergiants are huge, cool stars near the end of their lives. When one suddenly fades, it may have thrown off gas that turned into dust, as Betelgeuse probably did in 2019. Entries in this hunt list such fades after 2014. We looked at the same stars in an older survey. **Of 22 that could be measured, 8 had already lost about half of their visible light or more between 2000 and 2009.** Of 358 similar stars that no entry lists for a fade, only 16 had. Nine of the 22 also brightened by as much. So a deep fade alone doesn't show that such a star threw something off. The other 14 didn't lose that much, and their later fades may still be special.
 
 ## Results
 
@@ -148,7 +148,7 @@ That 8 or more listed stars fade happened in 8 of 20,000 deals. This can't tell 
 
 - **14 of 22 didn't lose that much.** Of 14 stars with a printed later depth, 5 had reached that number of magnitudes before. V changes about 1.4 times as much as Gaia's G, and if we count that, only 2 had.
 - **The listed stars were picked because they faded,** so a strong swing is no surprise. This is a finding about the lists, not about all red supergiants.
-- **"Not listed" means "not named".** Wolk's program counted 37 deep fades in the two Clouds, but the entry names only ten of those stars. Some of the others are probably among our 358. We can't tell which, because the entry's files don't name them.
+- **"Not listed" means "not listed for a fade".** Three of the 358 are named in an entry, but were set aside there: HV 2440, HV 2255 and LHA 120-S 26. None of them had faded by our rule. HV 2440 is the closest call, an entry holds it out as a "secondary lead". Counted as listed, it would make 8 of 23 against 16 of 357. Wolk's program counted 37 deep fades in the two Clouds, but the entry names only about a dozen of those stars. Some of the others are probably among our 358. We can't tell which, because the entry's files don't name them.
 - **We miss many fades.** Fewer than half of the sudden fades planted into the listed stars' own light came back, so "no difference shown" says little. We tried the test on invented stars. If 60 in 100 of the invented listed ones had faded once, it noticed that in 87 of 100 tries, but only in 41 if they also swing much more than the others. Fades shorter than about 80 days don't count at all.
 - **Two stars were left out** because we had seen their curves before we made the rule. HV 11423 would have counted. [W60] B90 can't be measured, because a neighbor's light is mixed in.
 - **Neighbors:** ASAS-3 has broad pixels. Without the 46 stars that show signs of a neighbor's light it is 7 of 19 against 14 of 315.
